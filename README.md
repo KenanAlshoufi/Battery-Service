@@ -1,8 +1,12 @@
 # 🚀 Battery-Service
-A service used to send email notifications.
+A Windows background service that monitors battery status, sends email alerts, and takes smart actions automatically.
 
 
+Battery Monitoring
+Monitors battery level and AC power status in real-time.
 
+Email Notifications
+Sends email alerts when battery level is below the threshold.
 <br><br>
 
 ### 📸 Preview
